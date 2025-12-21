@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="GraphQL.Api/GraphQL.Api.csproj" />
+  <Project Path="GraphQL.Application/GraphQL.Application.csproj" Id="e709e092-75af-42ee-8978-80321fd47772" />
+  <Project Path="GraphQL.Domain/GraphQL.Domain.csproj" Id="9bd98a7a-5fa2-4670-895f-71b808c81d77" />
+  <Project Path="GraphQL.Infrastructure/GraphQL.Infrastructure.csproj" Id="7baa1638-cde7-43ff-827b-9ccfb5e3f623" />
 </Solution>

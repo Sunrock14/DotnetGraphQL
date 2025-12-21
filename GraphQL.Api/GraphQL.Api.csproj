@@ -9,10 +9,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="HotChocolate.AspNetCore" Version="13.4.0" />
-    <PackageReference Include="HotChocolate.Data" Version="13.4.0" />
-    <PackageReference Include="HotChocolate.Diagnostics" Version="13.4.0" />
-    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
+    <ProjectReference Include="..\GraphQL.Application\GraphQL.Application.csproj" />
+    <ProjectReference Include="..\GraphQL.Infrastructure\GraphQL.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
